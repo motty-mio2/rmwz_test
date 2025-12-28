@@ -1,0 +1,13 @@
+services:
+  rmwz:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rmwz
+    command: ["/usr/bin/sleep", "infinity"]
+    # command: ["ros2", "run", "rmw_zenoh_cpp", "rmw_zenohd"]
+    environment:
+      - RMW_IMPLEMENTATION=rmw_zenoh_cpp
+#    volumes:
+#      - ./app:/root/app
+
